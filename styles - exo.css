@@ -136,7 +136,7 @@ body {
 }
 
 .logo img {
-    height: 105px;
+    height: 60px;
     width: auto;
     object-fit: contain;
 }
@@ -319,7 +319,7 @@ body {
 
 @media (max-width: 480px) {
     .logo img {
-        height: 92px;
+        height: 48px;
     }
 }
 

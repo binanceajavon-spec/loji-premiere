@@ -1,6 +1,50 @@
 // navbar.js - MODIFIE UNIQUEMENT LES BOUTONS AUTH
 console.log('🟢 navbar.js chargé - mode modification');
 
+const navbarStyle = document.createElement('style');
+navbarStyle.textContent = `
+    #navbar {
+        background: #000 !important;
+    }
+
+    #navbar .nav-links > a,
+    #navbar .nav-links > .dropdown-desktop > a,
+    #navbar .nav-links > .dropdown > a,
+    #navbar .nav-links > a:hover,
+    #navbar .nav-links > .dropdown-desktop > a:hover,
+    #navbar .nav-links > .dropdown > a:hover,
+    #navbar .nav-links .arrow-icon {
+        color: #fff !important;
+    }
+
+    #navbar #hamburgerMenu,
+    #navbar #hamburgerMenu.active {
+        position: relative;
+        z-index: 10002 !important;
+    }
+
+    #navbar #hamburgerMenu span {
+        background: #fff !important;
+    }
+
+    #navbar #hamburgerMenu.active span:nth-child(1) {
+        background: #000 !important;
+        opacity: 1 !important;
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    #navbar #hamburgerMenu.active span:nth-child(2) {
+        opacity: 0 !important;
+    }
+
+    #navbar #hamburgerMenu.active span:nth-child(3) {
+        background: #000 !important;
+        opacity: 1 !important;
+        transform: translateY(-8px) rotate(-45deg);
+    }
+`;
+document.head.appendChild(navbarStyle);
+
 function updateAuthButtons() {
     console.log('🟢 Mise à jour des boutons auth...');
     

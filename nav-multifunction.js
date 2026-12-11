@@ -102,7 +102,7 @@ class NavMultifunction {
             <div class="mobile-header mobile-only" id="mobileHeader">
                 <div class="nav-top" id="navTop">
                     <a href="index.html" class="logo">
-                        <img src="images/loji.png" alt="Loji">
+                        <img src="images/loji2.png" alt="Zolli">
                     </a>
                     <button class="hamburger-menu" id="hamburgerMenu">
                         <span></span><span></span><span></span>
@@ -162,7 +162,7 @@ class NavMultifunction {
             </div>
 
             <header class="navbar-simple desktop-only">
-                <a href="index.html" class="logo-simple"><img src="images/loji.png" alt="Loji"></a>
+                <a href="index.html" class="logo-simple"><img src="images/loji2.png" alt="Zolli"></a>
                 
                 <div class="desktop-search-center">
                     <input type="text" id="desktopSearchInput" placeholder="Ville, quartier, type de bien...">
@@ -473,7 +473,7 @@ class NavMultifunction {
             .mobile-header.scroll-mode { transform: translateY(-70px); }
             .nav-top { display: flex; justify-content: space-between; align-items: center; padding: 10px 5%; height: 70px; background: white; border-bottom: 1px solid #f0f0f0; transition: all 0.4s; }
             .mobile-header.scroll-mode .nav-top { opacity: 0; pointer-events: none; }
-            .logo img { height: 105px; width: auto; object-fit: contain; }
+            .logo img { height: 60px; width: auto; object-fit: contain; }
             
             .search-integrated { padding: 10px 5% 15px; background: white; transition: all 0.3s; }
             .mobile-header.scroll-mode .search-integrated { transform: none; margin-top: 0; }
@@ -531,7 +531,7 @@ class NavMultifunction {
                 .desktop-only { display: flex !important; }
                 .navbar-simple { position: fixed; top: 0; left: 0; width: 100%; height: 80px; background: white; border-bottom: 1px solid #e5e7eb; display: flex; justify-content: space-between; align-items: center; padding: 0 5%; z-index: 1000; }
                 .logo-simple img { 
-                    height: 110px; /* <--- MODIFICATION ICI : 40px → 60px */
+                    height: 60px;
                     width: auto; 
                     object-fit: contain; 
                 }
@@ -544,13 +544,16 @@ class NavMultifunction {
             }
             @media (max-width: 768px) { 
                 body { padding-top: 140px; } 
-                .logo img { height: 92px; }
+                .logo img { height: 48px; }
+                .logo { margin-left: 0; }
+                .mobile-dropdown-header .arrow-icon {
+                    color: #0057FF !important;
+                    display: inline-block !important;
+                    opacity: 1 !important;
+                    visibility: visible !important;
+                }
             }
 
-           .logo {
-        margin-left: -40px;  /* Valeur négative pour décaler vers la gauche */
-    }
- 
         `;
         document.head.appendChild(style);
         this.stylesAdded = true;

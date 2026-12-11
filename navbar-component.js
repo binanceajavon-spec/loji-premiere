@@ -11,7 +11,7 @@ class NavbarComponent {
 
         return `
         <a href="index.html" class="logo">
-            <img src="images/loji.png" alt="Loji">
+            <img src="images/loji2.png" alt="Zolli">
         </a>
 
         <nav class="nav-links">
@@ -189,7 +189,7 @@ class NavbarComponent {
             }
             
             .logo img {
-                height: 112px;
+                height: 60px;
                 width: auto;
                 object-fit: contain;
             }
@@ -662,10 +662,16 @@ class NavbarComponent {
                     height: 70px;
                 }
                 .logo img {
-                    height: 92px;
+                    height: 48px;
                 }
                 .logo {
-                    margin-left: -40px;
+                    margin-left: 0;
+                }
+                .mobile-dropdown-header .arrow-icon {
+                    color: #0057FF !important;
+                    display: inline-block !important;
+                    opacity: 1 !important;
+                    visibility: visible !important;
                 }
                 body {
                     overflow-x: hidden;
