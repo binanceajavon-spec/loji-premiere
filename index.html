@@ -39,6 +39,19 @@
     .material-icons, i.fab, i.fas {
         color: #00A3FF !important;
     }
+
+    @media (max-width: 768px) {
+        #navbar .logo {
+            margin-left: 0;
+        }
+
+        #navbar .mobile-dropdown-header .arrow-icon {
+            color: #0057FF !important;
+            display: inline-block !important;
+            opacity: 1 !important;
+            visibility: visible !important;
+        }
+    }
     
     /* Icône du filtre EN NOIR */
     #filterToggle .material-icons {
@@ -1411,6 +1424,18 @@
 <script src="auth.js"></script>
 <!-- Navbar component -->
 <script src="navbar-component.js"></script>
+<script src="navbar.js"></script>
+<script>
+    (() => {
+        const setHomepageNavbarLogo = () => {
+            const logo = document.querySelector('#navbar .logo img');
+            if (logo) logo.setAttribute('src', 'images/loji.png');
+        };
+
+        document.addEventListener('DOMContentLoaded', setHomepageNavbarLogo);
+        window.addEventListener('authStateChanged', setHomepageNavbarLogo);
+    })();
+</script>
 <!-- Scripts globaux -->
 <script src="script.js"></script>
 <script src="js/fix-mobile-menus.js"></script>
