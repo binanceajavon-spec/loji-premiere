@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,700;0,800;1,800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
 /* ========== CORRECTION POUR TRÈS PETITS ÉCRANS (iPhone SE, Microsoft Lumia) ========== */
 /* Ces styles ne s'appliquent QU'aux écrans de 375px et moins */
 
@@ -738,6 +741,105 @@ body {
     align-items: center;
 }
 
+/* STYLES BANDEAU DE CONFIANCE — LOJI */
+.loji-trust-band {
+    padding: 28px 20px;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.loji-trust-container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 28px 32px;
+    border-radius: 18px;
+    background: linear-gradient(90deg, #eff6ff 0%, #ffffff 55%, #1e3a8a 100%);
+    border: 1px solid #dbeafe;
+}
+
+.loji-trust-heading {
+    margin: 0 0 18px;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.loji-trust-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.loji-trust-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: #ffffff;
+    padding: 16px 18px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+
+.loji-trust-icon {
+    width: 28px;
+    height: 28px;
+    color: #1d6bf3;
+    flex-shrink: 0;
+}
+
+.loji-trust-icon svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.loji-trust-item h3 {
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.loji-trust-item p {
+    margin: 3px 0 0;
+    font-size: 0.82rem;
+    color: #64748b;
+}
+
+@media (max-width: 900px) {
+    .loji-trust-container {
+        padding: 22px 18px;
+    }
+
+    .loji-trust-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.lj{padding:40px 20px 56px;background:radial-gradient(circle at 0 0,#dcebff,transparent 35%),radial-gradient(circle at 100% 20%,#dff3ff,transparent 30%),#f4f7fb;font-family:-apple-system,Inter,"Segoe UI",sans-serif;color:#0b1530}
+.lj *{box-sizing:border-box}.lj-w{max-width:884px;margin:auto}.lj-head{text-align:center;margin-bottom:34px}
+.lj-badge{display:inline-block;padding:4px 12px;border:1px solid #8cc8ff;border-radius:99px;background:#e6f2ff;font-size:11px;font-weight:700;color:#1c3f75}
+.lj h2{margin:16px 0 14px;font-size:clamp(24px,4vw,30px);line-height:1.1;font-weight:800;letter-spacing:-.02em;color:#0b1530}.lj h2 em{font-style:normal;color:#1d7cf2}
+.lj-head p{margin:auto;max-width:400px;font-size:13.5px;line-height:1.4;color:#333f55}
+.lj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:44px}
+.lj-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;padding:0 16px 16px;border-radius:14px;background:linear-gradient(var(--f),#fff 55%);border:1px solid #e4e9f2;box-shadow:0 12px 24px -12px #0b153040;transition:transform .25s}
+.lj-card:hover{transform:translateY(-4px)}.lj-card::after{content:"";position:absolute;bottom:-1px;left:25%;right:25%;height:3px;border-radius:3px;background:var(--c);box-shadow:0 0 10px var(--c)}
+.lj-top{align-self:stretch;position:relative;height:122px;display:flex;justify-content:center;align-items:center}.lj-top img{width:122px}
+.lj-top b{position:absolute;right:0;top:14px;font-size:46px;color:var(--c);opacity:.38;line-height:1}
+.lj h3{margin:0 0 8px;font-size:14px;color:#0b1530}.lj-card p{flex:1;margin:0 0 14px;font-size:10.8px;line-height:1.45;color:#46516a}
+.lj-pill{padding:5px 10px;border-radius:99px;color:#fff;font-size:10.5px;font-weight:700;margin-bottom:6px}
+.lj-chip{padding:3px 8px;border-radius:99px;background:var(--f);border:1px solid #dbe3ef;font-size:9.5px}
+.lj-cta{display:flex;align-items:center;gap:14px;padding:22px;border-radius:14px;color:#fff;background:radial-gradient(circle at 70% 50%,#1747a8,transparent 35%),#0b1a3d}
+.lj-txt{flex:1}.lj h4{margin:0 0 8px;font-size:18.5px;color:#fff}.lj-txt p{margin:0 0 12px;font-size:11.5px;color:#c4cde2}
+.lj-txt span{display:inline-block;padding:4px 10px;border-radius:99px;background:#ffffff14;font-size:10px}
+.lj-keys{width:104px;mix-blend-mode:lighten}.lj-btns{display:grid;gap:8px;width:224px;flex-shrink:0}
+.lj-btns a{padding:9px 4px;white-space:nowrap;border-radius:7px;text-align:center;font-size:12px;font-weight:700;color:#fff;text-decoration:none;border:1px solid #ffffff40;background:#ffffff14}
+.lj-btns a:first-child{border:0;background:linear-gradient(90deg,#1d6bf3,#4a9bff);box-shadow:0 6px 16px -4px #3b8cff}
+@media(max-width:760px){.lj-grid{grid-template-columns:1fr}.lj-cta{flex-direction:column;text-align:center}.lj-btns{width:100%}.lj-card p{font-size:14px}}
+.lj{background:#fff}.lj h2,.lj h4,.lj h3{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800}
+.lj h2{font-size:clamp(28px,5vw,40px);line-height:1.15;letter-spacing:-.01em}.lj h2 em{font-style:italic;background:linear-gradient(90deg,#0b3fa8,#3b8cff);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:3px}
+.lj h3{font-size:15.5px}.lj-top img{mix-blend-mode:multiply}.lj-card:nth-child(2){background:linear-gradient(#cfe2ff,#f3f8ff)}.lj-card:nth-child(3) img{filter:grayscale(1) sepia(1) hue-rotate(170deg) saturate(2.2) brightness(1.15) contrast(.92)}
+.lj,.lj a{font-family:'Plus Jakarta Sans',system-ui,sans-serif}.lj h2{letter-spacing:-.035em}.lj h3,.lj h4{letter-spacing:-.02em}
 
 /* === BOUTON EXPLORER === */
 .explorer-btn {
@@ -2258,7 +2360,7 @@ body h1[style*="font-size: 3rem"] {
 
 
     /* IMPORT DE LA POLICE MONTSERRAT */
-    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
 
     /* ========== ZONE 1 - INCENTIVE ========== */
     .incentive-title {
