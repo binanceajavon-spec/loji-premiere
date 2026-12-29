@@ -2150,7 +2150,7 @@ body .image-text-section {
 }
 
 .footer-logo img {
-    height: 50px !important;
+    height: clamp(4.5rem, 6vw, 5rem) !important;
     margin: 0 auto;
     opacity: 0.9;
 }
