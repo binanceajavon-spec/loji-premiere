@@ -512,6 +512,87 @@
             .footer-grid {
                 grid-template-columns: 1fr;
             }
+
+        .hero-content .space-y-6 {
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            color: #fff !important;
+            font-size: clamp(2rem, 8vw, 3rem) !important;
+            line-height: 1.12 !important;
+            letter-spacing: -0.02em;
+        }
+
+        .hero-content h1 span,
+        .hero-content p {
+            color: #fff !important;
+        }
+
+        .hero-content .flex.md\:hidden {
+            justify-content: center;
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: clamp(2.1rem, 8.5vw, 3rem) !important;
+                text-align: center;
+                max-width: 100%;
+                margin-left: auto;
+                margin-right: auto;
+            }
+        }
+
+        .carousel-section .exclusive-heading h2,
+        .carousel-section .exclusive-heading p {
+            color: #111827 !important;
+            font-family: 'Montserrat', sans-serif !important;
+        }
+
+        .carousel-section .exclusive-heading h2 {
+            font-size: clamp(1.9rem, 2.8vw, 2.6rem) !important;
+            font-weight: 800 !important;
+            line-height: 1.12 !important;
+        }
+
+        .carousel-section .exclusive-heading p {
+            font-size: clamp(1rem, 1.4vw, 1.125rem) !important;
+            font-weight: 400 !important;
+        }
+
+        @media (min-width: 1024px) {
+            .hero-section {
+                overflow: visible;
+            }
+
+            .hero-section .grid {
+                grid-template-columns: minmax(0, 1fr) !important;
+                align-items: center !important;
+                gap: 1.5rem !important;
+                margin-top: 0 !important;
+            }
+
+            .hero-content .space-y-6 {
+                width: 100%;
+                text-align: center;
+            }
+
+            .hero-content h1 {
+                font-size: clamp(3rem, 5vw, 4.5rem) !important;
+            }
+
+            .desktop-explorer-btn {
+                position: static;
+                margin-top: 1.5rem;
+            }
+
+            .hero-section .search-container {
+                width: min(100%, 600px);
+                max-width: 600px;
+                justify-self: center;
+                margin: 0 !important;
+            }
+        }
         
     </style>
 
@@ -543,8 +624,7 @@
                     <div class="grid lg:grid-cols-2 gap-12 items-center">
                         <div class="space-y-6 text-white relative">
                             <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
-                                Trouvez mieux <br>plus vite <br>
-                                <span class="text-green-400">Moins d'effort</span> <br>Plus de résultat
+                                Votre lieu de rêve<br>en un clic
                             </h1>
                             <p class="text-lg text-gray-200">
                                 Des annonces claires, vérifiées et adaptées à vos besoins...
@@ -633,59 +713,6 @@
         </section>
             
 
-        <!-- BANDEAU DE CONFIANCE — LOJI -->
-        <section class="loji-trust-band" aria-label="Pourquoi chercher sur Loji ?">
-            <div class="loji-trust-container">
-                <h2 class="loji-trust-heading">Pourquoi chercher sur Loji ?</h2>
-                <div class="loji-trust-grid">
-                    <div class="loji-trust-item">
-                        <span class="loji-trust-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-                        </span>
-                        <div>
-                            <h3>100% Annonces Vérifiées</h3>
-                            <p>Équipes sur le terrain, zéro arnaque</p>
-                        </div>
-                    </div>
-
-                    <div class="loji-trust-item">
-                        <span class="loji-trust-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-                        </span>
-                        <div>
-                            <h3>Visites rapides 24/48h</h3>
-                            <p>Prenez rendez-vous en 3 clics</p>
-                        </div>
-                    </div>
-
-                    <div class="loji-trust-item">
-                        <span class="loji-trust-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 17a4 4 0 0 1-8 0V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2Z"/><path d="M16.7 13H19a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H7"/></svg>
-                        </span>
-                        <div>
-                            <h3>Zéro frais cachés</h3>
-                            <p>Prix transparents en FCFA, accompagnement complet</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-      
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-        
         <!-- Ligne de démarcation entre la partie description et le carrousel -->
         <hr class="border-t border-gray-200" style="border-color: #e5e7eb; margin: 2rem auto; max-width: 80%; border-top-width: 1px;">
 
@@ -727,8 +754,12 @@
 <section class="carousel-section">
     <!-- PREMIER CARROUSEL - LOGEMENTS POPULAIRES -->
     <div class="mb-16">
-        <div class="flex justify-between items-center mb-6">
-            <h2 class="text-2xl sm:text-3xl font-bold">Logements populaires · Abidjan ›</h2>
+        <div class="flex justify-between items-end gap-4 mb-6">
+            <div class="exclusive-heading">
+                <h2>Exclusivité <span>Zolli</span>
+                </h2>
+                <p class="mt-2">Des propriétés exclusives pour vous</p>
+            </div>
             <div class="flex items-center space-x-2">
                 <button id="prevTop"
                     class="w-10 h-10 rounded-full border border-gray-300 flex items-center justify-center text-gray-500 hover:shadow-md transition-all duration-300 hover:bg-gray-50">
